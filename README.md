@@ -37,6 +37,10 @@
   <img src="https://img.shields.io/badge/DAX-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="DAX">
   <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white" alt="dbt">
+  <img src="https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white" alt="BigQuery">
+  <img src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white" alt="Databricks">
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure">
   <img src="https://img.shields.io/badge/Power_Automate-0066FF?style=flat-square&logo=powerautomate&logoColor=white" alt="Power Automate">
   <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n">
   <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude">
@@ -110,9 +114,9 @@ Ciência de dados aplicada e automação inteligente. Soluções que aprendem co
 
 ---
 
-## 💬 Vamos conversar
+## 💬 Projetos e contato
 
-**Estou disponível para projetos de consultoria e freelance**, com atendimento remoto. Dá para contar comigo em:
+Além do trabalho fixo, atendo projetos pontuais de dados, de forma remota. O ponto de partida é sempre o ambiente que a empresa já tem, seja Power BI em cima de planilha, seja um data warehouse em nuvem já de pé. As frentes em que mais consigo ajudar:
 
 - Construção de painéis Power BI com indicador combinado com a área e número conferido
 - Refatoração de painel lento ou pesado, com antes e depois medido e os mesmos números
@@ -121,7 +125,7 @@ Ciência de dados aplicada e automação inteligente. Soluções que aprendem co
 - Automação em volta do relatório, como envio agendado por e-mail ou WhatsApp e painel para TV
 - Agentes conversacionais e automações sobre os dados da empresa
 
-Se você tem um painel que ninguém consegue manter, ou um processo manual que consome o time todo mês, me chama.
+Se existe um painel que ninguém consegue manter, ou um processo manual que toma o time todo mês, vale uma conversa.
 
 📧 **belmonte.matheus@gmail.com**
 💼 **[linkedin.com/in/mbelmontee](https://www.linkedin.com/in/mbelmontee)**
